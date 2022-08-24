@@ -24,3 +24,6 @@ Python 3.9.13 | Python tulkki ja kehitystyökalut | [https://www.python.org/down
 Also installed web browsers:
 * Mozilla Firefox
 * Google Chrome
+
+![nTon4yjmv9](https://user-images.githubusercontent.com/111853950/186420071-bdc0c416-9b42-4c14-b40c-9e6244467a8b.png)
+
