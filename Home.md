@@ -20,3 +20,7 @@ Github Desktop | Graafinen versionhallinta | [https://desktop.github.com/](https
 Visual Studio Code | Ohjelsmistoeditori | [https://code.visualstudio.com/](https://code.visualstudio.com/)
 Git | Versionhallinnan ydintoiminnot | [https://git-scm.com/](https://git-scm.com/)
 Python 3.9.13 | Python tulkki ja kehitystyökalut | [https://www.python.org/downloads/](https://www.python.org/downloads/)
+
+Also installed web browsers:
+* Mozilla Firefox
+* Google Chrome
