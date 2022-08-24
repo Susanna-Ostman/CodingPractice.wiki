@@ -9,10 +9,12 @@ HDD | 60 GB
 Processor Cores | 4
 Operating System | Windows 10 Enterprise 64 bit 21H2
 
+
+
 ## Applications
 | Name | Purpose | Link |
 |---|---|---|
-Draw.io desktop | ICT-kaavioiden piirtäminen | [draw.io](https://github.com/jgraph/drawio)
+Draw.io desktop | ICT-kaavioiden piirtäminen | [https://github.com/jgraph/drawio](https://github.com/jgraph/drawio)
 ShareX | Kuvaruutukaappausten tekeminen ja muokkaaminen | [https://getsharex.com/](https://getsharex.com/)
 Github Desktop | Graafinen versionhallinta | [https://desktop.github.com/](https://desktop.github.com/)
 Visual Studio Code | Ohjelsmistoeditori | [https://code.visualstudio.com/](https://code.visualstudio.com/)
