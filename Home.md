@@ -12,4 +12,4 @@ Operating System | Windows 10 Enterprise 64 bit 21H2
 ## Applications
 | Name | Purpose | Link |
 |---|---|---|
-Draw.io desktop | ICT-kaavioiden piirtäminen | [https://github.com/jgraph/drawio]
+Draw.io desktop | ICT-kaavioiden piirtäminen | [draw.io](https://github.com/jgraph/drawio)
