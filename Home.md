@@ -27,3 +27,12 @@ Also installed web browsers:
 
 ![nTon4yjmv9](https://user-images.githubusercontent.com/111853950/186420071-bdc0c416-9b42-4c14-b40c-9e6244467a8b.png)
 
+### Virtual Environment Creation
+
+> :bulb: Ideas
+
+> :warning: Do not press something
+
+##VisualStudio Code
+
+When coding python-apps, it's best to create virtual environments, so that the app has it's own independent Python interpreter and associated libraries. Virtual Environment is created with command: `python -m venv venv`.
